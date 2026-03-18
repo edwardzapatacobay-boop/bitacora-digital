@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Estilo responsivo</title>
+	<link rel="stylesheet" type="text/css" href="css/interno.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+	<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const slides = document.querySelector('.slides');
+    if (!slides) return;
+
+    let index = 0;
+    const totalSlides = document.querySelectorAll('.slide').length;
+
+    setInterval(() => {
+        index = (index + 1) % totalSlides;
+        slides.style.transform = `translateX(-${index * 100}%)`;
+    }, 3000);
+});
+</script>
+	<header>
+		<h1>Mi pagina web responsiva</h1>
+		<div class="menu-icon" onclick="toggleMenu()">&#9776;
+		</div>
+		<nav id=" navMenu">
+			<ul>
+				<li> <a href="index.html">Inicio</a></li>
+				<li> <a href="acerca.html">Acerca de</a></li>
+				<li> <a href="servicios.html">Servicios</a></li>
+				<li> <a href="contacto.html">Contactos</a></li>
+			</ul>
+		</nav>
+	</header>
+
+	<section class= "slider">
+		<div class="slides">
+			<div class="slides active">
+				<img src="img/banner1.jpg" alt="Slide1"
+			</div>
+		</div>
+		<div class="slide">
+				<img src="img/banner4.jpg" alt="Slide2"
+		</div>
+		<div class="slide">
+				<img src="img/banner3.jpg" alt="Slide3"
+		</div>
+		
+		<div class="container">
+			<div class="full-content">
+			<h2> Acerca de nosotros</h2>
+			<p>
+				Aqui va el contenido completo de la pagina.
+				Puede incluir texto, imagenes, tablas, formularios o lo que se desee.
+			</p>	
+			</div>
+		</div>
+
+	</section>
+		
+	<footer>
+		<p>Derechos de autor &copy; 2026 - MI Pagina Responsiva</p>
+	</footer>
+	<script>
+		function toggleMenu(){
+			const navMenu = document.getElementById("navMenu");
+			navMenu.classList.toggle("responsive");
+		}
+	</script>
+	<div class="floating-social">
+		<a href="#"><i class="fab fa-facebook-f"></i></a>
+		<a href="#"><i class="fab fa-instagram"></i></a>
+		<a href="#"><i class="fab fa-youtube"></i></a>
+	</div>
+</body>
+</html>

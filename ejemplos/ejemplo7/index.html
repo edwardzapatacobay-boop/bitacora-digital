@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Estilo Responsivo</title>
+	<link rel="stylesheet" type="text/css" href="css/estilo.css">
+</head>
+<body>
+    <header>
+    	<h1>Mi pagina web Responsiva</h1>
+    	<div class="menu-icon" onclick="toggleMenu()">&#9776;
+        </div>
+        <nav id="navMenu">
+        	<ul>
+        		<li><a href="#">Inicio</a></li>
+        		<li><a href="#">Acerca de</a></li>
+        		<li><a href="#">Servicios</a></li>
+        		<li><a href="#">Contacto</a></li>
+        	</ul>
+        </nav>
+    </header>
+    <div class="container">
+	     <div class="main-content">
+		<h2>Contenido Principal</h2>
+		<p>Este es el contenido principal de la pagina. Aqui puedes agregar texto, imagenes, videos, etc.
+		</p>
+	     </div>
+	     <div class="sidebar">
+	     	<h2>Barra Lateral</h2>
+	     	<p>Este es el contenido de la barra lateral. Puedes agregar enlaces, información adicional, etc.
+	     	</p>
+	     </div>
+    </div>
+    <footer>
+    	<p>Derechos de autor &copy; 2026 - Mi Página Responsiva</p>
+    </footer>
+<script>
+	function loggleMenu() {
+		const navMenu = document .getElementById("navMenu");
+		navMenu.classList.toggle("responsive");
+	}
+</script>
+
+</body>
+</html>

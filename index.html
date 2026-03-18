@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>TICS 4</title>
+	<link rel="stylesheet" type="text/css" href="css/estilo.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+	<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const slides = document.querySelector('.slides');
+    if (!slides) return;
+
+    let index = 0;
+    const totalSlides = document.querySelectorAll('.slide').length;
+
+    setInterval(() => {
+        index = (index + 1) % totalSlides;
+        slides.style.transform = `translateX(-${index * 100}%)`;
+    }, 3000);
+});
+</script>
+	<header>
+		<h1>Bitácora Digital</h1>
+		<div class="menu-icon" onclick="toggleMenu()">&#9776;
+		</div>
+<nav id="navMenu">
+  <ul>
+    <li><a href="#">Inicio</a></li>
+
+    <li>
+      <a href="#">Ejemplos</a>
+      <ul>
+       	<li><a href="ejemplos/ejemplo1/index.html">ejemplo 1</a></li>
+              	<li><a href="ejemplos/ejemplo2/index.html">ejemplo 2</a></li>
+              	<li><a href="ejemplos/ejemplo3/index.html">ejemplo 3</a></li>
+              	<li><a href="ejemplos/ejemplo4/index.html">ejemplo 4</a></li>
+              	<li><a href="ejemplos/ejemplo5/index.html">ejemplo 5</a></li>
+              	<li><a href="ejemplos/ejemplo6/index.html">ejemplo 6</a></li>
+              	<li><a href="ejemplos/ejemplo7/index.html">ejemplo 7</a></li>
+              	<li><a href="ejemplos/ejemplo8/index.html">ejemplo 8</a></li>
+      </ul>
+    </li>
+
+    <li>
+      <a href="#">ADAS</a>
+      <ul>
+        	<li><a href="adas/ada1_sitioweb_interdisiplinario/index.html">ADA 1</a></li>
+              	<li><a href="adas/ada2-sitio web personal/index.html">ADA 2</a></li>
+              	<li><a href="adas/ada3_destino_turístico/index.html">ADA 3</a></li>
+              	<li><a href="adas/ada4-sitio web con enfoque social o comunitario/index.html">ADA 4</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+	</header>
+
+	<section class="slider">
+    <div class="slides">
+        <div class="slide">
+            <img src="img/banner1.jpg">
+        </div>
+        <div class="slide">
+            <img src="img/banner2.jpg">
+        </div>
+        <div class="slide">
+            <img src="img/banner3.jpg">
+        </div>
+    </div>
+</section>
+
+	<div class="container">
+		<div class="main-content">
+			<div class= "info-section">
+				<div class= "info-text">
+					<h2>Bienvenidos a mi sitio Web que tratara sobre mi bitacora digital</h2>
+					<p>Este es un espacio donde observaras todos los ejemplos que realizamos en clases y todas las adas marcadas por nuestro docente el maestro TSU CHI HAAS DAVID FERNANDO.</p>
+				</div>
+				<div class= "info-image">
+					<img src= "img/01.jpg" alt="edward">
+				</div>
+			</div>
+		</div>
+		
+	<footer>
+		<p>Derechos de autor &copy; 2026 - MI BITÁCORA DIGITAL ZAPATA EDWARD</p>
+	</footer>
+	<script>
+		function toggleMenu(){
+			const navMenu = document.getElementById("navMenu");
+			navMenu.classList.toggle("responsive");
+		}
+	</script>
+	
+</body>
+</html>

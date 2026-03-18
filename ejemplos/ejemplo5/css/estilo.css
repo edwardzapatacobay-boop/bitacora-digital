@@ -1,0 +1,66 @@
+#principal {
+	width: 900px;
+	height: auto; overflow: hidden;
+	border: 0px solid #000;
+	margin: auto;
+}
+
+.texto{
+	font-family: Arial;
+	font-size: 20px ;
+	font-weight: bold;
+	font-style: italic;
+	color: #FFF;
+	background-color: #16C3CC;
+	border-style: solid;
+	border-color: #1920B3;
+	border-width: 6px;
+	margin: 4px;
+	padding: 10px;
+	border-radius: 2px;
+}
+
+.texto1{
+	font-family: Bauhaus 93 ;
+	font-size: 20px ;
+	font-weight: bold;
+	font-style: italic;
+	color: #FFF;
+	background-color: #16C3CC;
+	border-style: solid;
+	border-color: #1920B3;
+	border-width: 6px;
+	margin: 4px;
+	padding: 10px;
+	border-radius: 2px;
+}
+
+.texto2{
+	font-family: Algerian;
+	font-size: 20px ;
+	font-weight: bold;
+	font-style: italic;
+	color: #FFF;
+	background-color: #16C3CC;
+	border-style: solid;
+	border-color: #1920B3;
+	border-width: 6px;
+	margin: 4px;
+	padding: 10px;
+	border-radius: 2px;
+}
+
+.texto3{
+	font-family: Harlow Solid Italic;
+	font-size: 20px ;
+	font-weight: bold;
+	font-style: italic;
+	color: #F4320B;
+	background-color: #16C3CC;
+	border-style: solid;
+	border-color: #1920B3;
+	border-width: 6px;
+	margin: 4px;
+	padding: 10px;
+	border-radius: 2px;
+}
